@@ -1,7 +1,7 @@
 --- 
 document: 
   name: "Documento di prova"
-  short_name: doc-proca
+  short_name: docs
   description: "Descrizione"
   tags:
     - Docs Italia
